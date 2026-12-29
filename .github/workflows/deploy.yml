@@ -29,7 +29,8 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: latest
+          # 固定版本，避免 Hugo 升级导致主题构建突然失败
+          hugo-version: '0.173.2'
           extended: true
 
       - name: Build
